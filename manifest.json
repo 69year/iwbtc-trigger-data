@@ -1,0 +1,18 @@
+{
+  "gameVersion": "2.7844",
+  "updatedAt": "2026-12-04",
+  "files": {
+    "function-library.json": "触发器函数库：104 个类、2989 个函数的签名与说明。编辑器按它渲染函数列表、参数表和调用模板。",
+    "trigger-parameters.json": "触发器参数表：枚举选项（变量类型、运算符、Unity 枚举）和函数分组。"
+  },
+  "i18n": {
+    "builtin": ["zh-CN"],
+    "locales": ["zh-CN", "en-US", "ja-JP", "ko-KR"],
+    "files": {
+      "zh-CN.json": "作者原文（函数名 / 调用模板 / 说明）",
+      "en-US.json": "英文翻译",
+      "ja-JP.json": "日文翻译",
+      "ko-KR.json": "韩文翻译"
+    }
+  }
+}
