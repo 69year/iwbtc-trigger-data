@@ -4594,7 +4594,8 @@
     "text": "·の名前"
   },
   "MusicManager::GetCurrentBGMusic()": {
-    "displayName": "現在のBGM"
+    "displayName": "現在のBGM",
+    "text": "現在のBGM"
   },
   "MusicManager::GetLoopState(AudioSource)": {
     "displayName": "ループ状態",
